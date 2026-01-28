@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+<title>{% block title %}{{ title }}{% endblock %}</title>
+
+<h1>{% block content %}
+
+    {% if user.is_authenticated %}
+        <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+                <a class="nav-link" href="{% url 'product_list' %}">Все товары</a>
+            </li>
+            {% for category in categories %}
+            <li class="nav-item">
+                <a class="nav-link" href="{% url 'product_list_by_category' category.slug %}">
+                {{ category.name }}
+                </a>
+            </li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+
+    {% if user.is_staff %}
+        <a href="/admin/"><button >Админ</button></a>
+    {% endif %}
+
+    {% endblock %}</h1>
+

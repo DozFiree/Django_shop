@@ -1,0 +1,40 @@
+[
+    {
+        "model": "products.category",
+        "pk": 1,
+        "fields": {
+            "name": "smartfony-i-fototehnika",
+            "slug": "smartfony-i-fototehnika"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 1,
+        "fields": {
+            "category": 1,
+            "name": "smartfon-tecno-spark",
+            "slug": "5434913-656-smartfon-tecno-spark-go-2024-64-gb-goluboj",
+            "image": "products/4acc565e39afabb6a788849350070e8c9bd5f6ab0cc1a2b9d9c6214e1fd918bd.jpg",
+            "description": "",
+            "price": "12000.00",
+            "available": true,
+            "created": "2026-01-26T09:12:23.147Z",
+            "updated": "2026-01-26T09:12:23.147Z"
+        }
+    },
+    {
+        "model": "products.product",
+        "pk": 2,
+        "fields": {
+            "category": 1,
+            "name": "smartfon-infinix-smart",
+            "slug": "67-smartfon-infinix-smart-9-128-gb-serebristyj",
+            "image": "products/4eb3f6cc6e23ae97ee11632e6e6d044fea568628f59dce458067047f14849126.jpg",
+            "description": "",
+            "price": "15000.00",
+            "available": true,
+            "created": "2026-01-26T09:13:13.346Z",
+            "updated": "2026-01-26T09:13:13.346Z"
+        }
+    }
+]
